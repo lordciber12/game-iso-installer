@@ -1,0 +1,418 @@
+{
+  "schema_version": 1,
+  "note": "URLs are official Microsoft locations. sha256 is null wherever a hash was not independently confirmed; those entries are verified by Authenticode plus explicit user confirmation. url null = no confident official URL (supply the installer manually).",
+  "redists": [
+    {
+      "id": "vc2005-x86",
+      "name": "Microsoft Visual C++ 2005 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": null,
+      "filename": "vcredist_x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Visual C++ 2005 Redistributable",
+          "x86"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "vc2005-x64",
+      "name": "Microsoft Visual C++ 2005 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": null,
+      "filename": "vcredist_x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Visual C++ 2005 Redistributable",
+          "x64"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "vc2008-x86",
+      "name": "Microsoft Visual C++ 2008 SP1 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x86.exe",
+      "filename": "vcredist2008_x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Visual C++ 2008 Redistributable",
+          "x86"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "vc2008-x64",
+      "name": "Microsoft Visual C++ 2008 SP1 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": "https://download.microsoft.com/download/5/D/8/5D8C65CB-C849-4025-8E95-C3966CAFD8AE/vcredist_x64.exe",
+      "filename": "vcredist2008_x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Visual C++ 2008 Redistributable",
+          "x64"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "vc2010-x86",
+      "name": "Microsoft Visual C++ 2010 SP1 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x86.exe",
+      "filename": "vcredist2010_x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\10.0\\VC\\VCRedist\\x86",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2010-x64",
+      "name": "Microsoft Visual C++ 2010 SP1 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": "https://download.microsoft.com/download/1/6/5/165255E7-1014-4D0A-B094-B6A430A6BFFC/vcredist_x64.exe",
+      "filename": "vcredist2010_x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\10.0\\VC\\VCRedist\\x64",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2012-x86",
+      "name": "Microsoft Visual C++ 2012 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x86.exe",
+      "filename": "vcredist2012_x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\11.0\\VC\\Runtimes\\x86",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2012-x64",
+      "name": "Microsoft Visual C++ 2012 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": "https://download.microsoft.com/download/1/6/B/16B06F60-3B20-4FF2-B699-5E9B7962F9AE/VSU_4/vcredist_x64.exe",
+      "filename": "vcredist2012_x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\11.0\\VC\\Runtimes\\x64",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2013-x86",
+      "name": "Microsoft Visual C++ 2013 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": "https://aka.ms/highdpimfc2013x86enu",
+      "filename": "vcredist2013_x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\12.0\\VC\\Runtimes\\x86",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2013-x64",
+      "name": "Microsoft Visual C++ 2013 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": "https://aka.ms/highdpimfc2013x64enu",
+      "filename": "vcredist2013_x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\12.0\\VC\\Runtimes\\x64",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": false
+    },
+    {
+      "id": "vc2015-2022-x86",
+      "name": "Microsoft Visual C++ 2015-2022 Redistributable (x86)",
+      "family": "vc",
+      "arch": "x86",
+      "url": "https://aka.ms/vs/17/release/vc_redist.x86.exe",
+      "filename": "vc_redist.x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x86",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": true
+    },
+    {
+      "id": "vc2015-2022-x64",
+      "name": "Microsoft Visual C++ 2015-2022 Redistributable (x64)",
+      "family": "vc",
+      "arch": "x64",
+      "url": "https://aka.ms/vs/17/release/vc_redist.x64.exe",
+      "filename": "vc_redist.x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\VisualStudio\\14.0\\VC\\Runtimes\\x64",
+        "name": "Installed",
+        "min": 1
+      },
+      "default": true
+    },
+    {
+      "id": "directx-jun2010",
+      "name": "DirectX End-User Runtime (June 2010)",
+      "family": "directx",
+      "arch": "any",
+      "url": "https://download.microsoft.com/download/8/4/A/84A35BF1-DAFE-4AE8-82AF-AD2AE20B6B14/directx_Jun2010_redist.exe",
+      "filename": "directx_Jun2010_redist.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/silent"
+      ],
+      "detect": {
+        "type": "file",
+        "paths": [
+          "%SystemRoot%\\SysWOW64\\d3dx9_43.dll",
+          "%SystemRoot%\\System32\\d3dx9_43.dll"
+        ]
+      },
+      "default": true
+    },
+    {
+      "id": "dotnet-fx-4.8",
+      "name": ".NET Framework 4.8",
+      "family": "dotnet-fx",
+      "arch": "any",
+      "url": "https://go.microsoft.com/fwlink/?linkid=2088631",
+      "filename": "ndp48-x86-x64-allos-enu.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/q",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "value",
+        "key": "SOFTWARE\\Microsoft\\NET Framework Setup\\NDP\\v4\\Full",
+        "name": "Release",
+        "min": 528040
+      },
+      "default": false
+    },
+    {
+      "id": "dotnet-desktop-6-x64",
+      "name": ".NET Desktop Runtime 6 (x64)",
+      "family": "dotnet-desktop",
+      "arch": "x64",
+      "url": "https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x64.exe",
+      "filename": "windowsdesktop-runtime-6-win-x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Windows Desktop Runtime - 6.",
+          "(x64)"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "dotnet-desktop-6-x86",
+      "name": ".NET Desktop Runtime 6 (x86)",
+      "family": "dotnet-desktop",
+      "arch": "x86",
+      "url": "https://aka.ms/dotnet/6.0/windowsdesktop-runtime-win-x86.exe",
+      "filename": "windowsdesktop-runtime-6-win-x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Windows Desktop Runtime - 6.",
+          "(x86)"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "dotnet-desktop-8-x64",
+      "name": ".NET Desktop Runtime 8 (x64)",
+      "family": "dotnet-desktop",
+      "arch": "x64",
+      "url": "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x64.exe",
+      "filename": "windowsdesktop-runtime-8-win-x64.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Windows Desktop Runtime - 8.",
+          "(x64)"
+        ]
+      },
+      "default": false
+    },
+    {
+      "id": "dotnet-desktop-8-x86",
+      "name": ".NET Desktop Runtime 8 (x86)",
+      "family": "dotnet-desktop",
+      "arch": "x86",
+      "url": "https://aka.ms/dotnet/8.0/windowsdesktop-runtime-win-x86.exe",
+      "filename": "windowsdesktop-runtime-8-win-x86.exe",
+      "sha256": null,
+      "verify": "authenticode",
+      "publisher": "Microsoft Corporation",
+      "silent_args": [
+        "/install",
+        "/quiet",
+        "/norestart"
+      ],
+      "detect": {
+        "type": "uninstall",
+        "contains": [
+          "Microsoft Windows Desktop Runtime - 8.",
+          "(x86)"
+        ]
+      },
+      "default": false
+    }
+  ]
+}
