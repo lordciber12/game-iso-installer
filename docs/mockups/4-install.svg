@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="720" viewBox="0 0 980 720" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<title>Mockup (illustration, not a real screenshot)</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7c5cff"/><stop offset="1" stop-color="#22d3ee"/></linearGradient></defs>
+<rect width="980" height="720" fill="#0f1115"/>
+<circle cx="70" cy="44" r="19" fill="#171a21" stroke="#7c5cff" stroke-width="4"/><path d="M64 36 L80 44 L64 52Z" fill="#22d3ee"/>
+<text x="102" y="42" font-size="22" font-weight="700" fill="#e7e9ee">Game ISO Installer</text><text x="102" y="62" font-size="12" fill="#8b93a7">mount · detect · install · done</text>
+<text x="940" y="42" font-size="12" fill="#8b93a7" text-anchor="end">v0.1.0</text><text x="940" y="62" font-size="12" font-weight="700" fill="#7c5cff" text-anchor="end">by ElementX</text>
+<line x1="132" y1="118" x2="278" y2="118" stroke="#262b36" stroke-width="3" stroke-linecap="round"/>
+<line x1="322" y1="118" x2="468" y2="118" stroke="#262b36" stroke-width="3" stroke-linecap="round"/>
+<line x1="512" y1="118" x2="658" y2="118" stroke="#262b36" stroke-width="3" stroke-linecap="round"/>
+<line x1="702" y1="118" x2="848" y2="118" stroke="#262b36" stroke-width="3" stroke-linecap="round"/>
+<line x1="132" y1="118" x2="278" y2="118" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<line x1="322" y1="118" x2="468" y2="118" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<line x1="512" y1="118" x2="658" y2="118" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<line x1="702" y1="118" x2="848" y2="118" stroke="#262b36" stroke-width="3" stroke-linecap="round"/>
+<circle cx="110" cy="118" r="15" fill="#7c5cff" stroke="#7c5cff" stroke-width="2"/><path d="M104 118 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="110" y="154" font-size="12" fill="#e7e9ee" text-anchor="middle" >ISO</text>
+<circle cx="300" cy="118" r="15" fill="#7c5cff" stroke="#7c5cff" stroke-width="2"/><path d="M294 118 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="300" y="154" font-size="12" fill="#e7e9ee" text-anchor="middle" >Verify</text>
+<circle cx="490" cy="118" r="15" fill="#7c5cff" stroke="#7c5cff" stroke-width="2"/><path d="M484 118 l5 5 l9 -10" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="490" y="154" font-size="12" fill="#e7e9ee" text-anchor="middle" >Plan</text>
+<circle cx="680" cy="118" r="19" fill="none" stroke="#7c5cff" stroke-opacity=".4" stroke-width="2"/><circle cx="680" cy="118" r="15" fill="#7c5cff" stroke="#22d3ee" stroke-width="2"/><text x="680" y="123" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="680" y="154" font-size="12" fill="#e7e9ee" text-anchor="middle" font-weight="700">Install</text>
+<circle cx="870" cy="118" r="15" fill="#171a21" stroke="#262b36" stroke-width="2"/><text x="870" y="123" font-size="13" font-weight="700" fill="#8b93a7" text-anchor="middle">5</text>
+<text x="870" y="154" font-size="12" fill="#8b93a7" text-anchor="middle" >Done</text>
+<rect x="40" y="180" width="900" height="410" rx="16" fill="#171a21" stroke="#262b36"/><text x="64" y="214" font-size="16" fill="#e7e9ee" font-weight="700" text-anchor="start">Installing</text><text x="916" y="216" font-size="24" fill="#22d3ee" font-weight="700" text-anchor="end">62%</text><rect x="64" y="232" width="852" height="18" rx="9" fill="#20242e"/><rect x="64" y="232" width="528" height="18" rx="9" fill="url(#g)"/><rect x="330" y="232" width="60" height="18" fill="#fff" fill-opacity=".14"/><rect x="64" y="262" width="852" height="306" rx="8" fill="#0f1115" stroke="#262b36"/><text x="80" y="262" font-size="12" fill="#c9cfdb"  text-anchor="start">Mounted D:\ISOs\Neon_Drift.iso as E:</text><text x="80" y="280" font-size="12" fill="#c9cfdb"  text-anchor="start">Plan for 'Neon Drift'</text><text x="80" y="298" font-size="12" fill="#c9cfdb"  text-anchor="start">  1. [CHANGES SYSTEM] Download VC++ 2015-2022 x64 …</text><text x="80" y="316" font-size="12" fill="#34d399"  text-anchor="start">  [ok] Download Microsoft Visual C++ 2015-2022 (x64)</text><text x="80" y="334" font-size="12" fill="#34d399"  text-anchor="start">  [ok] Install VC++ 2015-2022 (x64) silently (/install /quiet /norestart)</text><text x="80" y="352" font-size="12" fill="#34d399"  text-anchor="start">  [ok] Extract DirectX June 2010 Runtime silently</text><text x="80" y="370" font-size="12" fill="#34d399"  text-anchor="start">  [ok] Run DXSETUP.exe /silent</text><text x="80" y="388" font-size="12" fill="#c9cfdb"  text-anchor="start">  Run installer E:\setup.exe - interactive …</text><rect x="40" y="602" width="110" height="40" rx="20" fill="#1b1f27" stroke="#232834"/><text x="95" y="627" font-size="14" fill="#555d70" font-weight="700" text-anchor="middle">Back</text><rect x="790" y="602" width="150" height="40" rx="20" fill="#1b1f27" stroke="#232834"/><text x="865" y="627" font-size="14" fill="#555d70" font-weight="700" text-anchor="middle">Finish</text>
+<line x1="40" y1="684" x2="940" y2="684" stroke="#262b36"/><text x="490" y="706" font-size="12" fill="#8b93a7" text-anchor="middle">Only your own legally obtained ISOs. No keys, no cracks.</text>
+<text x="940" y="20" font-size="10" fill="#4b5263" text-anchor="end">illustration / mockup — not a real screenshot</text>
+</svg>

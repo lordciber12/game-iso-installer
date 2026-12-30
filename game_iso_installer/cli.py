@@ -55,6 +55,8 @@ def _parser() -> argparse.ArgumentParser:
     lb.add_argument("name", nargs="?")
     lb.add_argument("--library-file")
 
+    sub.add_parser("gui", help="open the graphical wizard (default on Windows when no command is given)")
+
     vf = sub.add_parser("verify", help="compare a file's SHA-256/MD5 with an expected value")
     vf.add_argument("file")
     vf.add_argument("expected")
@@ -135,6 +137,18 @@ def _cmd_library(a) -> int:
     return 0
 
 
+def _cmd_gui() -> int:
+    try:
+        from .gui import run
+        return run()
+    except ImportError as exc:  # tkinter missing
+        print("error: the GUI needs tkinter (%s). The CLI works without it." % exc, file=sys.stderr)
+        return 1
+    except Exception as exc:  # tk.TclError: no display
+        print("error: cannot open the GUI: %s" % exc, file=sys.stderr)
+        return 1
+
+
 def _cmd_verify(a) -> int:
     try:
         r = verify_file(a.file, a.expected, a.algorithm)
@@ -147,7 +161,13 @@ def _cmd_verify(a) -> int:
 
 def main(argv: Optional[List[str]] = None, runner: Optional[CommandRunner] = None,
          registry: Optional[RegistryReader] = None) -> int:
+    if argv is None:
+        argv = sys.argv[1:]
+        if not argv and os.name == "nt":
+            argv = ["gui"]  # run with no arguments on Windows
     a = _parser().parse_args(argv)
+    if a.command == "gui":
+        return _cmd_gui()
     simulate = getattr(a, "simulate", False)
     runner = runner or WindowsPowerShellRunner()
     if simulate:
