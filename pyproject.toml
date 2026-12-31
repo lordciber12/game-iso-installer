@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-iso-installer"
+version = "0.1.0"
+description = "Install your own game ISOs on Windows: mount, detect installer, add missing runtimes, shortcuts."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Anthony Atencio / ElementX Corporation" }]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+game-iso-installer = "game_iso_installer.cli:main"
+
+[tool.setuptools]
+packages = ["game_iso_installer", "game_iso_installer.gui"]
+
+[tool.setuptools.package-data]
+game_iso_installer = ["data/*.json"]

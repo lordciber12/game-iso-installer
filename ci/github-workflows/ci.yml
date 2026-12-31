@@ -1,0 +1,30 @@
+# TEMPLATE: copy to .github/workflows/ci.yml to enable (this repo's tooling does not write to .github/).
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.9", "3.12"]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: Unit tests (unittest)
+        run: python -m unittest discover -s tests -t .
+      - name: Install pytest
+        run: python -m pip install pytest
+      - name: Unit tests (pytest)
+        run: python -m pytest -q
+      - name: Window smoke test under Xvfb (Linux)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update && sudo apt-get install -y python3-tk xvfb
+          # system Python is the one that gets python3-tk
+          xvfb-run -a /usr/bin/python3 -m unittest tests.test_gui_smoke -v
