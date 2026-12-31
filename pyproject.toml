@@ -21,7 +21,7 @@ dependencies = []
 game-iso-installer = "game_iso_installer.cli:main"
 
 [tool.setuptools]
-packages = ["game_iso_installer"]
+packages = ["game_iso_installer", "game_iso_installer.gui"]
 
 [tool.setuptools.package-data]
 game_iso_installer = ["data/*.json"]
